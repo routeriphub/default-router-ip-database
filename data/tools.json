@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "subnet-calculator",
+    "title": "IPv4 CIDR Subnet Calculator",
+    "short_title": "Subnet Calculator",
+    "desc": "Calculate network ID, broadcast address, CIDR prefix (/8 to /30), usable host range, and binary subnet masks in real time.",
+    "icon": "calculator"
+  },
+  {
+    "slug": "wifi-qr-code",
+    "title": "Wi-Fi QR Code Generator & Printable Card",
+    "short_title": "Wi-Fi QR Generator",
+    "desc": "Create encrypted WPA2/WPA3 QR codes for seamless smartphone guest network logins. Download high-resolution PNG or printable sign.",
+    "icon": "qr"
+  },
+  {
+    "slug": "detect-gateway",
+    "title": "Local Router Gateway Auto-Detector",
+    "short_title": "Gateway Auto-Detector",
+    "desc": "Browser-based WebRTC and local probe utility that detects your active gateway subnet (192.168.1.1, 192.168.0.1, or 10.0.0.1).",
+    "icon": "radar"
+  },
+  {
+    "slug": "router-password-generator",
+    "title": "WPA3 Secure Router Password Generator",
+    "short_title": "Password Generator",
+    "desc": "Generate cryptographically secure 16-to-32 character passwords compliant with WPA3, Wi-Fi 6, and router admin authentication standards.",
+    "icon": "lock"
+  },
+  {
+    "slug": "port-checker",
+    "title": "Port Forwarding Directory & Latency Probe",
+    "short_title": "Port Directory",
+    "desc": "Quick lookup directory for common networking and gaming ports (Plex, Minecraft, SSH, HTTP) with port forwarding instructions.",
+    "icon": "server"
+  },
+  {
+    "slug": "cidr-cheat-sheet",
+    "title": "CIDR Subnet Cheat-Sheet & CSV Exporter",
+    "short_title": "CIDR Cheat-Sheet",
+    "desc": "Complete reference table for IPv4 prefix lengths (/0 to /32) with total IPs, usable hosts, and wildcard masks with CSV download.",
+    "icon": "table"
+  },
+  {
+    "slug": "ip-address-checker",
+    "title": "Public IP Address & Geolocation Lookup",
+    "short_title": "IP Address Checker",
+    "desc": "Inspect your public IPv4 and IPv6 address, ISP provider, Autonomous System Number (ASN), reverse DNS, and geolocation details.",
+    "icon": "globe"
+  },
+  {
+    "slug": "dns-propagation",
+    "title": "Global DNS Propagation Checker",
+    "short_title": "DNS Propagation",
+    "desc": "Check real-time DNS record propagation (A, AAAA, CNAME, MX, TXT, NS, SOA) across multiple worldwide recursive DNS servers via DNS-over-HTTPS.",
+    "icon": "satellite"
+  }
+]

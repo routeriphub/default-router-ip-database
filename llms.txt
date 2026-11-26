@@ -1,0 +1,63 @@
+# RouterIPHub
+> The open, authoritative technical reference platform and diagnostic knowledgebase for RFC 1918 private gateway IP addresses, hardware setup sheets, default credentials, and interactive networking tools.
+
+Date: 2026-11-27
+Website: https://routeriphub.com
+
+RouterIPHub indexes 252 specific router models, 20 major hardware brands, 10 carrier-grade ISP gateways, 9 extender setup portals, and 26 private gateway subnets. Designed for human network administrators and autonomous AI agents requiring deterministic default configurations and troubleshooting matrices.
+
+## Core Reference Directories
+- [Hardware Models Directory](https://routeriphub.com/routers/): Technical setup sheets, Wi-Fi specs, reset procedures, and factory credentials for 252 router models.
+- [ISP Gateway Portals](https://routeriphub.com/isp/): Carrier-specific default gateways for Comcast Xfinity, AT&T Fiber, Verizon Fios, Spectrum, and CenturyLink.
+- [Hardware Brand Directories](https://routeriphub.com/brands/): Master index across 20 major networking hardware manufacturers including Netgear, TP-Link, ASUS, Linksys, and MikroTik.
+- [Private IP Gateway Hubs](https://routeriphub.com/ip/): Comprehensive diagnostic guides for RFC 1918 gateway subnets including 192.168.1.1, 192.168.0.1, 10.0.0.1, 192.168.100.1, and 192.168.1.254.
+- [Interactive Networking Utilities](https://routeriphub.com/tools/): Browser-based networking tools including Subnet Calculator, Wi-Fi QR Code Generator, IP Address Checker, and DNS Propagation Tester.
+- [Wi-Fi Range Extenders Directory](https://routeriphub.com/extenders/): Setup portals, fallback IPs (192.168.1.250, 192.168.0.254), and pairing diagnostics for Netgear, TP-Link, and Linksys extenders.
+- [Gateway IP Discovery Guide](https://routeriphub.com/find-router-ip/): Platform-specific terminal commands (Windows, macOS, Linux, iOS, Android) to determine local gateway addresses.
+- [Router Setup & Reset Guides](https://routeriphub.com/howto/): Complete guides archive covering router settings access, Wi-Fi passwords, factory resets, Access Point mode, DNS, Wi-Fi 7, and ONT bridging.
+
+## Featured Router Setup Guides
+- [ASUS RT-AX88U AX6000 Setup Guide](https://routeriphub.com/routers/asus-rt-ax88u/): Complete installation, router.asus.com login, 8x LAN port configuration, Wi-Fi 6 settings, and factory reset procedure.
+- [Netgear Nighthawk AX6 (RAX50) Setup Guide](https://routeriphub.com/routers/netgear-nighthawk-rax50/): Step-by-step setup, routerlogin.net admin access, Wi-Fi 6 optimization, and reset steps.
+- [Netgear Nighthawk AX12 (RAX120) Setup Guide](https://routeriphub.com/routers/netgear-nighthawk-rax120/): 12-stream Wi-Fi 6 setup, multi-gig 5G/2.5G/1G WAN/LAN configuration, and hardware diagnostics.
+- [Netgear Nighthawk Pro Gaming XR1000 Setup Guide](https://routeriphub.com/routers/netgear-nighthawk-xr1000/): DumaOS 3.0 configuration, Geo-Filter setup, Ping Heatmap, and hardware reset instructions.
+- [PLDT Default Login Guide](https://routeriphub.com/routers/pldt/): Verified 192.168.1.1 admin credentials, Wi-Fi setup, and model troubleshooting for PLDT Home routers.
+- [Synology RT6600ax Wi-Fi 6 Router Guide](https://routeriphub.com/routers/synology-rt6600ax/): SRM router setup, 192.168.1.1 gateway, VLAN network segmentation, and Safe Access.
+- [Synology RT2600ac Router Guide](https://routeriphub.com/routers/synology-rt2600ac/): Dual-WAN setup, Smart Connect Wi-Fi, and factory reset procedures.
+
+## ISP Gateway Portals & Extenders
+- [Comcast Xfinity xFi Gateway Admin Guide](https://routeriphub.com/isp/xfinity-gateway-login-admin-access/): 10.0.0.1 login, Bridge Mode activation, and default credentials.
+- [AT&T Fiber BGW Gateway Admin Guide](https://routeriphub.com/isp/att-fiber-gateway-login-admin-access/): 192.168.1.254 access, IP Passthrough configuration, and Device Access Code setup.
+- [Verizon Fios Gateway Admin Guide](https://routeriphub.com/isp/verizon-fios-gateway-login-admin-access/): 192.168.1.1 login, CR1000A / G3100 setup, and admin password recovery.
+- [Spectrum Router Admin Guide](https://routeriphub.com/isp/spectrum-router-login-admin-access/): 192.168.1.1 login, My Spectrum app pairing, and Wi-Fi management.
+- [mywifiext.net Netgear Extender Guide](https://routeriphub.com/extenders/mywifiext-net/): Official login and fallback IP guide for Netgear EX, EAX, and EXS series extenders.
+- [tplinkrepeater.net TP-Link Extender Guide](https://routeriphub.com/extenders/tplinkrepeater-net/): TP-Link range extender quick setup, 192.168.0.254 fallback, and Tether app pairing.
+- [How Do I Access My Router Settings Page?](https://routeriphub.com/howto/access-my-router-settings-page/): Step-by-step tutorial on finding management IPs, admin logins, and troubleshooting access errors.
+- [Why Is 192.168.1.1 Not Working in My Browser?](https://routeriphub.com/howto/why-is-192-168-1-1-not-working/): Step-by-step browser, VPN, proxy, private DNS, and gateway troubleshooting fixes for 192.168.1.1.
+- [Why Can't I Access My BT Hub Manager?](https://routeriphub.com/howto/why-cant-i-access-my-bt-hub-manager/): Fixes for 192.168.1.254, bthomehub.home, browser HTTPS warnings, and BT settings card admin password errors.
+- [How to Change Password of Tenda WiFi Without Entering the Previous Password](https://routeriphub.com/howto/change-tenda-wifi-password-without-previous-password/): Recovery via the Tenda WiFi app, web Forgot password?, and safe factory reset steps for tendawifi.com / 192.168.0.1.
+
+## Machine-Readable Datasets & APIs
+- [Open-Source Router Dataset (GitHub)](https://github.com/routeriphub/default-router-ip-database): Official public GitHub repository containing raw router IP mappings, default passwords, and schema dumps.
+- [Full LLM Knowledgebase Context](https://routeriphub.com/llms-full.txt): Complete uncompressed dataset containing full hardware models, credentials, subnets, and setup guides.
+- [Router Hardware Catalog JSON](https://routeriphub.com/data/routers.json): Programmatic REST API dataset of 252 router specifications and credentials.
+- [Hardware Tabular CSV Export](https://routeriphub.com/data/routers.csv): Comma-delimited dataset for spreadsheet ingestion and offline auditing.
+- [ANSI SQL Database Dump](https://routeriphub.com/data/routers.sql): Relational database dump compatible with PostgreSQL, MySQL, and SQLite.
+- [Gateway Subnets Dataset](https://routeriphub.com/data/gateways.json): Subnet masks, broadcast addresses, and manufacturer allocations for private gateways.
+- [Global Search Index](https://routeriphub.com/data/search-index.json): Lightweight search index covering all indexed models, brands, and IPs.
+- [XML Sitemap Index](https://routeriphub.com/sitemap.xml): Comprehensive sitemap index covering all model, brand, IP, ISP, extender, tool, and guide URLs.
+
+## Gateway Quick Reference
+- [192.168.1.1 Setup Guide](https://routeriphub.com/ip/192-168-1-1/): Default gateway for Netgear, ASUS, Linksys, and Cisco. Factory default credentials: admin / password or admin / admin.
+- [192.168.0.1 Setup Guide](https://routeriphub.com/ip/192-168-0-1/): Default gateway for TP-Link and D-Link. Factory default credentials: admin / admin.
+- [10.0.0.1 Setup Guide](https://routeriphub.com/ip/10-0-0-1/): Default gateway for Comcast Xfinity xFi Gateways and Apple AirPort. Default credentials: admin / password.
+- [192.168.1.254 Setup Guide](https://routeriphub.com/ip/192-168-1-254/): Default gateway for AT&T Fiber BGW gateways and BT Smart Hub. Uses printed Device Access Code.
+- [192.168.100.1 Setup & Status Guide](https://routeriphub.com/ip/192-168-100-1/): Cable modem status page and gateway login for Arris SURFboard, Motorola, Netgear, and Huawei ONTs. Downstream/upstream signal diagnostic levels and default passwords.
+- [192.168.2.1 Setup Guide](https://routeriphub.com/ip/192-168-2-1/): Default gateway for Belkin routers and Bell Canada Home Hub. Factory credentials: admin / [blank].
+- [192.168.88.1 Setup Guide](https://routeriphub.com/ip/192-168-88-1/): Default gateway for MikroTik RouterOS devices. Default login: admin / [blank].
+- [192.168.178.1 Setup Guide](https://routeriphub.com/ip/192-168-178-1/): Default gateway for AVM FRITZ!Box European routers. Login via printed device password.
+
+## Optional
+- [Developer API Reference](https://routeriphub.com/developers/): Documentation for integrating RouterIPHub JSON/CSV data feeds into third-party network scanners.
+- [Editorial Policy & Hardware Verification](https://routeriphub.com/editorial-policy/): Methodology for hardware credential verification and errata handling.
+- [Authors & Verification Lab](https://routeriphub.com/authors/): Editorial contributors and network engineering verification credentials.
